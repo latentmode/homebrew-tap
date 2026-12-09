@@ -5,7 +5,7 @@ Official Homebrew tap for **[Flint](https://github.com/latentmode/flint)** — a
 ## Install
 
 ```bash
-brew install --cask --no-quarantine latentmode/tap/flint
+brew install --cask latentmode/tap/flint
 ```
 
 This installs both:

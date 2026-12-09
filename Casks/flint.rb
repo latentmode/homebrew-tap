@@ -19,9 +19,7 @@ cask "flint" do
 
   caveats <<~EOS
     Flint requires an Apple Silicon M3, M4, M5, or M6 Mac running macOS 26.4+.
-    Because Flint.app is currently ad-hoc signed, install with:
-      brew install --cask --no-quarantine latentmode/tap/flint
-    Or clear quarantine after install:
+    Because Flint.app is currently ad-hoc signed, if macOS Gatekeeper prompts on first launch, run:
       xattr -dr com.apple.quarantine /Applications/Flint.app
 
     Quick start:
