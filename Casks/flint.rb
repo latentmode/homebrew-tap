@@ -1,6 +1,6 @@
 cask "flint" do
   version "0.2.0"
-  sha256 "8d97a40f68620e676357141c3282caa233603f8afc85bd60e0ace2fc47129b62"
+  sha256 "cd639d879ac20613fdf9b8a1ddaaf67340aaf0879eade6b7d00d876b5a4e149b"
 
   url "https://github.com/latentmode/flint/releases/download/v#{version}/Flint-#{version}-arm64.dmg"
   name "Flint"
@@ -19,8 +19,7 @@ cask "flint" do
 
   caveats <<~EOS
     Flint requires an Apple Silicon M3, M4, M5, or M6 Mac running macOS 26.4+.
-    Because Flint.app is currently ad-hoc signed, if macOS Gatekeeper prompts on first launch, run:
-      xattr -dr com.apple.quarantine /Applications/Flint.app
+    Signed with Developer ID and notarized by Apple.
 
     Quick start:
       1. Open Flint from Applications (lives in your macOS menu bar)
