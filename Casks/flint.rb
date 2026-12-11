@@ -1,6 +1,6 @@
 cask "flint" do
-  version "0.6.5"
-  sha256 "ea31824b6c3cf0bfab50e6afd9a33d4393404c97c3b7a175d60b52596bd21da6"
+  version "0.6.6"
+  sha256 "c95ae9468bf87394c36b1d4bb760012cf4023c26a556a62b5122f18e03826d10"
 
   url "https://github.com/latentmode/flint/releases/download/v#{version}/Flint-#{version}-arm64.dmg"
   name "Flint"
