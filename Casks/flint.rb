@@ -1,20 +1,21 @@
 cask "flint" do
-  version "0.6.6"
-  sha256 "c95ae9468bf87394c36b1d4bb760012cf4023c26a556a62b5122f18e03826d10"
+  version "0.6.7"
+  sha256 "b73ff055917b44e46cb0c5e26972b1e12f998a4f8f10ca79abce6d45c62f083e"
 
   url "https://github.com/latentmode/flint/releases/download/v#{version}/Flint-#{version}-arm64.dmg"
   name "Flint"
-  desc "Apple Silicon (M3-M6) Metal 4 inference engine and menu bar app for Qwen4-35B-A3B"
+  desc "Metal 4 inference engine and menu bar app for Qwen4 on Apple Silicon"
   homepage "https://github.com/latentmode/flint"
 
   depends_on arch: :arm64
+  depends_on :macos
 
   app "Flint.app"
   binary "#{appdir}/Flint.app/Contents/Resources/bin/flint"
 
   zap trash: [
-    "~/Library/Preferences/dev.latentmode.flint.plist",
     "~/.flint",
+    "~/Library/Preferences/dev.latentmode.flint.plist",
   ]
 
   caveats <<~EOS
