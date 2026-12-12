@@ -1,13 +1,25 @@
 # LatentMode Homebrew Tap
 
-Official Homebrew tap for **[Flint](https://github.com/latentmode/flint)** — an Apple Silicon (M3–M6) Metal 4 inference engine and native macOS menu bar app for Qwen4-35B-A3B.
+Install [Latent Chat, Scenes and Agent](https://github.com/latentmode/apps) and [Flint](https://github.com/latentmode/flint) on Apple Silicon. Choose the cask for each app you want.
 
-## Install
+## Latent apps
+
+Each app requires macOS 14 Sonoma or later and includes the local runner. You can use them independently or together.
+
+| App | Homebrew cask |
+| --- | --- |
+| [Latent Chat](https://github.com/latentmode/apps#latent-chat) | `brew install --cask latentmode/tap/latent-chat` |
+| [Latent Scenes](https://github.com/latentmode/apps#latent-scenes) | `brew install --cask latentmode/tap/latent-scenes` |
+| [Latent Agent](https://github.com/latentmode/apps#latent-agent) | `brew install --cask latentmode/tap/latent-agent` |
+
+Open an app from Applications and go to Settings to [connect a model](https://github.com/latentmode/apps#connect-a-model). If you install more than one app, update them together so they share the same runner version.
+
+## Flint
+
+For local inference on an M3–M6 Mac with macOS 26.4 or later, install Flint separately.
 
 ```bash
 brew install --cask latentmode/tap/flint
 ```
 
-This installs both:
-- **`/Applications/Flint.app`** — Native macOS status bar app (start/stop server, fast `hf-xet` model downloads, 1-click OpenCode & Pi setup)
-- **`flint`** CLI on your `PATH` (`flint serve`, `flint download`, `flint setup all`, `flint opencode`, `flint pi`)
+The cask installs `/Applications/Flint.app` and adds the `flint` CLI to your `PATH`. Start the local server from the menu bar or use `flint serve`.
