@@ -1,6 +1,6 @@
 cask "nosedive" do
-  version "0.8.0"
-  sha256 "c4cf8de619cbc0b65d041d827db3f3755d4aadc993aa46c65195de49cbd6e159"
+  version "0.8.1"
+  sha256 "c8cd4b7e011ab3f57c3b62f2004436d94b85679d633a4abe70efbbd3014ec3e1"
 
   url "https://github.com/latentmode/nosedive/releases/download/v#{version}/Nosedive-#{version}.zip"
   name "Nosedive"
