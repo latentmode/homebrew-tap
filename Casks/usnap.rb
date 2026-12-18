@@ -1,8 +1,8 @@
 cask "usnap" do
   version "1.0.0"
-  sha256 "041534351a2c4546d9f0260566c15bbbecfc6623281797a2a4b5c97d0a47c6dd"
+  sha256 "768766031e971c4c0cad09f572c9ae0d612ba7633439f652f14d4d24c7e41fc7"
 
-  url "https://github.com/latentmode/usnap/releases/download/v#{version}/usnap-#{version}-arm64.zip"
+  url "https://github.com/latentmode/usnap/releases/download/v#{version}/usnap-#{version}-arm64.dmg"
   name "usnap"
   desc "Ultra-lightweight native macOS screenshot and annotation app"
   homepage "https://ltnt.run/usnap/"
