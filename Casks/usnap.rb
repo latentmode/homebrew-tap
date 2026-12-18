@@ -1,6 +1,6 @@
 cask "usnap" do
-  version "1.0.1"
-  sha256 "be458291c6a36a9f6146c5d60066232f9fb04709949497e4a0877bde64e2e890"
+  version "1.0.2"
+  sha256 "a4d01b6b47022f69114b4fda4db189064f7636badda981877b4693700e5644b7"
 
   url "https://github.com/latentmode/usnap/releases/download/v#{version}/usnap-#{version}-arm64.dmg"
   name "usnap"
