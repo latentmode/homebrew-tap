@@ -8,7 +8,7 @@ cask "usnap" do
   homepage "https://ltnt.run/usnap/"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "usnap.app"
 
