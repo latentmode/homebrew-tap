@@ -1,6 +1,6 @@
 cask "usnap" do
-  version "1.0.0"
-  sha256 "a8993606ff04c1f1bfa87deda533c5e4ec96a61675e5f9c3d38742d7bde7c8b7"
+  version "1.0.1"
+  sha256 "be458291c6a36a9f6146c5d60066232f9fb04709949497e4a0877bde64e2e890"
 
   url "https://github.com/latentmode/usnap/releases/download/v#{version}/usnap-#{version}-arm64.dmg"
   name "usnap"
@@ -19,7 +19,7 @@ cask "usnap" do
   ]
 
   caveats <<~EOS
-    usnap lives in your macOS menu bar (~896 KB app, 0% idle CPU, ~10 MB RAM).
+    usnap lives in your macOS menu bar (~984 KB app, 0% idle CPU, ~10 MB RAM).
     Signed with Developer ID and notarized by Apple.
 
     Shortcuts:
